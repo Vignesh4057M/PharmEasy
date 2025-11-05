@@ -1,0 +1,99 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* Section Title */
+.contact-section h1 {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 2rem;
+  color: #222;
+}
+
+/* Container Layout */
+.contact-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 20px 50px;
+}
+
+/* Column Styles */
+.contact-info,
+.contact-form,
+.contact-map {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Contact Info */
+.contact-info h2 {
+  margin-bottom: 15px;
+  color: #0056b3;
+}
+.contact-info p {
+  margin: 10px 0;
+  font-size: 0.95rem;
+}
+.icon {
+  margin-right: 8px;
+}
+
+/* Contact Form */
+.contact-form h2 {
+  margin-bottom: 15px;
+  color: #0056b3;
+}
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.3s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #0056b3;
+  outline: none;
+}
+.contact-form button {
+  padding: 10px;
+  background-color: #0056b3;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.contact-form button:hover {
+  background-color: #003d82;
+}
+
+/* Map Section */
+.contact-map h2 {
+  margin-bottom: 15px;
+  color: #0056b3;
+  text-align: left;
+}
+.contact-map img {
+  width: 100%;
+  border-radius: 10px;
+}
